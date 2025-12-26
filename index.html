@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Neon Snake Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-ui">
+        <h1>Score: <span id="score">0</span></h1>
+    </div>
+
+    <div id="canvas-wrapper">
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        
+        <div id="start-screen" class="overlay">
+            <h2>CHOOSE LEVEL</h2>
+            <div class="level-buttons">
+                <button onclick="startGame(400)">SLOW</button>
+                <button onclick="startGame(200)">MEDIUM</button>
+                <button onclick="startGame(100)">FAST</button>
+            </div>
+        </div>
+
+        <div id="overlay" class="overlay hidden">
+            <h2 style="color: #ff0066;">GAME OVER</h2>
+            <button onclick="showStartScreen()">MAIN MENU</button>
+        </div>
+    </div>
+
+    <div class="controls">
+        <div class="btn" id="up">▲</div>
+        <div class="btn" id="left">◀</div>
+        <div class="btn" id="down">▼</div>
+        <div class="btn" id="right">▶</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
